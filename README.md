@@ -14,9 +14,9 @@ OneNomad is an independent software studio building an open-core AI platform. Fo
 | Product | Role | License | Status |
 |---------|------|---------|--------|
 | **🔥 [Pyre](https://github.com/OneNomad-LLC/pyre)** | The control plane for local intelligence — multi-agent runtime that adapts to your hardware | BSL (pending) | Public Beta |
-| **🧠 [Engram](https://github.com/mattstvartak/engram)** | Long-term memory for AI agents — hybrid retrieval, knowledge graph, spreading activation | BSL | Live |
-| **🎭 [Persona](https://github.com/mattstvartak/persona)** | Evolving personality and style — Plutchik emotions, Big Five traits, soul files | BSL | Live |
-| **📚 [Cortex](https://github.com/onenomad/cortex)** | The on-prem knowledge engine for AI agents — ingest your docs, code, calendars, tickets | Private (commercial) | Internal Testing |
+| **🧠 [Engram](https://github.com/OneNomad-LLC/engram)** | Long-term memory for AI agents — hybrid retrieval, knowledge graph, spreading activation | BSL | Live |
+| **🎭 [Persona](https://github.com/OneNomad-LLC/persona)** | Evolving personality and style — Plutchik emotions, Big Five traits, soul files | BSL | Live |
+| **📚 [Cortex](https://github.com/OneNomad-LLC/cortex)** | The on-prem knowledge engine for AI agents — ingest your docs, code, calendars, tickets | Private (commercial) | Internal Testing |
 
 ## Why these four
 
